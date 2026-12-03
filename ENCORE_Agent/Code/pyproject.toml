@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "encore-agent"
+version = "0.1.0"
+description = "Local harness foundation for ENCORE research projects"
+requires-python = ">=3.11"
+dependencies = ["pypdf>=6.19,<7", "pydantic>=2.12,<3"]
+
+[project.optional-dependencies]
+mcp = ["mcp>=2,<3"]
+
+[project.scripts]
+encore-agent = "encore_agent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.data-files]
+"skills/doi-investigation" = ["skills/doi-investigation/SKILL.md"]

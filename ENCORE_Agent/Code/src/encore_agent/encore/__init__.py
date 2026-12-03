@@ -1,0 +1,1 @@
+"""Explicit project discovery conventions."""

@@ -1,0 +1,22 @@
+{
+  "project_root": "SamplePapers",
+  "description": "Four existing research PDFs for the literature decision-layer comparison. DOI candidates were observed on page 1; identity and metadata remain to be checked by the existing tools.",
+  "cases": [
+    {
+      "pdf": "Andersson-2020-Single-cell and spatial transcr.pdf",
+      "page_1_doi_candidate": "10.1038/s42003-020-01247-y"
+    },
+    {
+      "pdf": "Bergenstrahle-2020-Seamless integration of ima.pdf",
+      "page_1_doi_candidate": "10.1186/s12864-020-06832-3"
+    },
+    {
+      "pdf": "Gong-2013-DeconRNASeq_ a statistical framework.pdf",
+      "page_1_doi_candidate": "10.1093/bioinformatics/btt090"
+    },
+    {
+      "pdf": "Hafemeister-2019-Normalization and variance st.pdf",
+      "page_1_doi_candidate": "10.1186/s13059-019-1874-1"
+    }
+  ]
+}
